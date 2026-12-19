@@ -2,6 +2,12 @@
 	"name": "b13/slash-force",
 	"type": "typo3-cms-extension",
 	"description": "Forces a slash on URLs by redirecting.",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=slash-force",
+	"support": {
+		"docs": "https://github.com/b13/slash-force#readme",
+		"source": "https://github.com/b13/slash-force",
+		"issues": "https://github.com/b13/slash-force/issues"
+	},
 	"require": {
 		"typo3/cms-core": "^11.5 || ^12.4 || ^13.4 || ^14.3"
 	},
