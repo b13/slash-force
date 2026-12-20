@@ -34,6 +34,13 @@ class SlashForcer implements MiddlewareInterface
             return $handler->handle($request);
         }
 
+        // b13/ai-bots-love-markdown removes its suffix (e.g. /ai-bots-love.md) from the
+        // URI before routing. Without this check, a Markdown request would be redirected
+        // to the HTML page.
+        if ($request->getAttribute('ai-bots-love-markdown.requested') === true) {
+            return $handler->handle($request);
+        }
+
         $uri = $request->getUri();
 
         if (str_ends_with($uri->getPath(), '/')
