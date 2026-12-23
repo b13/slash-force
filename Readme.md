@@ -6,6 +6,16 @@ without a trailing slash. This can lead to duplicate content issues, and is gene
 This extension will redirect any URL that does not end in a slash to the same URL with a slash if the current page
 type is configured like this.
 
+## Installation
+
+Install the extension via composer:
+
+```bash
+composer req b13/slash-force
+```
+
+Slash Force supports TYPO3 v11.5, v12.4, v13.4, and v14.3.
+
 ## Configuration
 
 Install the extension. It will look for any page types in the site configuration, that are configured to end in a slash.
